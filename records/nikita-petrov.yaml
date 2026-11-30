@@ -1,0 +1,4 @@
+subdomain: nikita-petrov
+type: CNAME
+target: cradle5.github.io
+repository: https://github.com/Cradle5/lab05-page
