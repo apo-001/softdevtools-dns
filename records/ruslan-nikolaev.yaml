@@ -1,0 +1,4 @@
+subdomain: ruslan-nikolaev
+type: CNAME
+target: ruslan212121.github.io
+repository: https://github.com/ruslan212121/lab-05
